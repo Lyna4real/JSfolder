@@ -1,0 +1,98 @@
+
+/* Center everything on the page */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 50px;
+    background-image: url("https://images.pexels.com/photos/6434149/pexels-photo-6434149.jpeg");
+    background-repeat:none;
+    background-size: cover;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: solid;
+    font-style: normal;
+    font-variation-settings:
+    "width" 100;
+    display:flex;
+}
+
+/* Style the title and label */
+h1 {
+    margin-bottom: 10px;
+    font-size: 10vh;
+}
+
+label {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+/* Container for input and add button */
+input, button {
+    padding: 10px 15px;
+    border-radius: 8px; /* Smooth, rounded edges */
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 1rem;
+}
+
+input {
+    width: 250px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #666; /* Subtle focus effect */
+}
+
+/* The "Add" Button */
+button {
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+    border: none;
+    margin-left: 5px;
+    transition: background 0.2s;
+    margin-top: 2vh;
+
+}
+
+button:hover {
+    background-color: #555;
+}
+
+/* The List Area */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+    width: 350px; /* Limits width so it stays centered */
+}
+
+/* Each List Item (The <li>) */
+li {
+    background: rgba(255, 255, 255, 0.9); /* Slight transparency looks modern */
+    margin-bottom: 10px;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between; /* Pushes Delete button to the right */
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Soft shadow for depth */
+}
+
+/* The Delete Button inside the list */
+li button {
+    background-color: #ff4d4d;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    border-radius: 6px;
+}
+
+li button:hover {
+    background-color: #cc0000;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="todolist.css">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Wassup dude!</h1>
+    <label for="shopping">What you're planning for today?:</label>
+    <input type="text" name="shopping-input" id="shopping" placeholder="type something here...">
+    <button>Add</button>
+    <ul></ul>
+    <script>
+
+
+        //the variables:
+        let inputting=document.querySelector("input");
+        let adding=document.querySelector("button");
+        let list=document.querySelector("ul");
+
+
+        function adder (){
+            let listItem=document.createElement("li");
+            let deleter=document.createElement("button");
+            let spann=document.createElement("span");
+
+            if(inputting.value.trim()===""){
+                return;
+            }
+
+            spann.textContent=inputting.value;
+            deleter.textContent="Delete";
+            listItem.append(spann,deleter);
+            list.appendChild(listItem);
+
+
+            inputting.value="";
+
+            deleter.addEventListener("click", ()=> list.removeChild(listItem))
+        }
+
+
+        adding.addEventListener('click', adder);
+    </script>
+</body>
+</html>
